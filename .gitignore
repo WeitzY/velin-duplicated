@@ -1,0 +1,71 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+dist/
+build/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment variables (CRITICAL: Keep secrets secure)
+.env
+.env.*
+.env*.local
+*.pem
+
+# Supabase local tooling
+supabase/.branches
+supabase/.temp
+supabase/logs
+supabase/seed.sql
+
+# Vercel
+.vercel
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+
+# Editor directories and files
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+tmp/
+temp/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Playwright
+playwright-report/
+playwright/.auth/
+test-results/
+blob-report/
+
+# Optional npm cache
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Turbo
+.turbo/
