@@ -1,5 +1,5 @@
 import { createStore } from 'zustand/vanilla'
-import type { ViewMode } from '@/components/dashboard/view-mode-selector'
+import type { ViewMode } from '@/components/dashboard/filters/view-mode-selector'
 
 export type SortDirection = 'asc' | 'desc'
 
